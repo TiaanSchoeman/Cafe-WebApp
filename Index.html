@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Panda Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="images/Logo2.png" alt="Red Panda Café Logo" class="logo">
+      <h1>🧋 Red Panda Café</h1>
+      <p class="subtitle">Craft your cozy coffee companion</p>
+    </header>
+
+    <main>
+      <section class="coffee-section">
+        <h2>Choose Your Coffee</h2>
+        <div class="coffee-options">
+          <div class="coffee-card" data-coffee="Espresso">
+            <img src="images/Espresso.jpg" alt="Espresso">
+            <p>Espresso</p>
+          </div>
+          <div class="coffee-card" data-coffee="Latte">
+            <img src="images/Latte.jpg" alt="Latte">
+            <p>Latte</p>
+          </div>
+          <div class="coffee-card" data-coffee="Cappuccino">
+            <img src="images/Cappuccino.jpg" alt="Cappuccino">
+            <p>Cappuccino</p>
+          </div>
+          <div class="coffee-card" data-coffee="Mocha">
+            <img src="images/Mocha.jpg" alt="Mocha">
+            <p>Mocha</p>
+          </div>
+          <div class="coffee-card" data-coffee="Americano">
+            <img src="images/Americano.jpg" alt="Americano">
+            <p>Americano</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sweetness-section">
+        <h2>Sweetness Level</h2>
+        <div class="sweetness-options">
+          <div class="sweetness-btn" data-sweetness="No Sugar">No Sugar</div>
+          <div class="sweetness-btn" data-sweetness="Mild">Mild</div>
+          <div class="sweetness-btn" data-sweetness="Medium">Medium</div>
+          <div class="sweetness-btn" data-sweetness="Sweet">Sweet</div>
+        </div>
+      </section>
+
+      <section class="order-section">
+        <button id="submitOrder">Confirm My Coffee</button>
+        <div id="orderResult" class="result"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
